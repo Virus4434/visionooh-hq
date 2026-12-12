@@ -500,7 +500,7 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
     minutes: 60,
     learn: [
       'Three parts: the lead list, Claude (picks people and writes each email), and a sending tool (sends from warmed inboxes, follows up, catches replies).',
-      'Claude talks to the sending tool through a connector. Instantly has an official one; any sender with a Claude connector or a Zapier app works the same way.',
+      'Claude talks to the sending tool through a connector. Start free with Apollo (already connected to your Claude). When you outgrow it, move to Instantly or Smartlead: the prompts below work with any sender that has a Claude connector.',
       'A scheduled task runs the whole loop by itself every weekday, in the cloud. You only read replies and the daily summary.',
       'Send from a separate domain with warmed-up inboxes, 30 to 50 emails per inbox a day. That keeps visionooh.in out of spam.',
     ],
@@ -508,17 +508,17 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
       {
         id: 's1',
         title: 'Set up the sending side',
-        body: 'In your sending tool (Instantly by default): buy one or two look-alike domains, connect 2 to 3 Google inboxes on them, and switch on warm-up. Give warm-up two weeks before the first send. Ask Akshay before paying for domains or plans.',
+        body: 'Free start: in Apollo, link one mailbox (Settings, Mailboxes). Apollo’s free plan gives you 1 mailbox and 2 sequences. To scale later: buy one or two look-alike domains, connect 2 to 3 Google inboxes in Instantly or Smartlead and switch on warm-up for two weeks. Ask Akshay before paying for domains or plans.',
         xp: 30,
-        link: { label: 'Instantly', href: 'https://instantly.ai/' },
+        link: { label: 'Apollo', href: 'https://app.apollo.io/' },
       },
       {
         id: 's2',
         title: 'Connect the sender to Claude',
-        body: 'In Claude, open Settings, then Connectors, and add your sending tool. Instantly has an official connector; if yours doesn’t, connect it through Zapier. Then check it works.',
+        body: 'Apollo is already in your Claude connectors, so just check it works. Moving to Instantly later? Add its connector in Settings, then Connectors (its connector needs the Growth plan).',
         xp: 30,
-        link: { label: 'Connect Instantly to Claude', href: 'https://developer.instantly.ai/mcp/quickstart' },
-        prompt: 'Using my sending tool connector: list my email accounts with their warm-up status and daily limits, and list my campaigns. Don’t change anything.',
+        link: { label: 'Instantly connector (later)', href: 'https://developer.instantly.ai/mcp/quickstart' },
+        prompt: 'Using my sending tool connector: list my linked mailboxes with their daily limits, and list my sequences or campaigns. Don’t change anything.',
       },
       {
         id: 's3',
@@ -533,7 +533,7 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
         title: 'Let Claude build the campaign',
         body: 'Claude writes a three-step sequence and creates it in the sender, paused, so you can read it first.',
         xp: 40,
-        prompt: 'Using my sending tool connector, create a campaign called "VisionOOH Bharat outreach", PAUSED. Sequence: email 1 on day 0, follow-up on day 3, last nudge on day 7. Email 1 starts with {{personalization}} (a custom field I will fill per lead), then one line of proof (we run outdoor for Amul and Mother Dairy across 100+ towns; 25 towns went live in 10 days), then one easy ask: a 15-minute call. Under 90 words. Follow-ups under 50 words. Plain text, no links, a one-line opt-out at the end. Weekdays 10 am to 5 pm IST, max 40 emails per inbox per day. Show me everything you created.',
+        prompt: 'Using my sending tool connector, create a sequence (campaign) called "VisionOOH Bharat outreach", PAUSED. Sequence: email 1 on day 0, follow-up on day 3, last nudge on day 7. Email 1 starts with {{personalization}} (a custom field I will fill per lead), then one line of proof (we run outdoor for Amul and Mother Dairy across 100+ towns; 25 towns went live in 10 days), then one easy ask: a 15-minute call. Under 90 words. Follow-ups under 50 words. Plain text, no links, a one-line opt-out at the end. Weekdays 10 am to 5 pm IST, max 40 emails per inbox per day. Show me everything you created.',
       },
       {
         id: 's5',
