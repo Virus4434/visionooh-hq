@@ -639,7 +639,7 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
       {
         id: 'b8',
         title: 'Learn the safety rules',
-        body: 'The quick WhatsApp link is unofficial: it breaks WhatsApp’s rules and the number can be banned, fastest if it messages strangers or many people. Never use it for cold or bulk messages. Never share the bot token or AI key. Only your own Telegram account may talk to the bot. No bank or password access. Rates, discounts and approvals always go to Akshay.',
+        body: 'The quick WhatsApp link is unofficial: it breaks WhatsApp’s rules and the number can be banned, fastest if it messages strangers or many people. Never use it for cold or bulk messages. Never share the bot token or AI key. Only let your own Telegram account talk to the bot. No bank or password access, ever. Start with read-only jobs (briefs, research, drafts) before anything that sends. Check what it sends before you act on it. Rates, discounts and approvals always go to Akshay.',
         xp: 20,
       },
     ],
