@@ -190,10 +190,10 @@ export default function Levels() {
         <div>
           <p className='hq-label'>02 · The mission map</p>
           <h2 className='font-display mt-4 text-[clamp(2.8rem,6vw,5.4rem)] leading-[0.95]'>
-            Nine levels to <em className='text-[var(--hq-amber2)]'>orbit.</em>
+            Ten levels to <em className='text-[var(--hq-amber2)]'>orbit.</em>
           </h2>
           <p className='mt-4 max-w-xl text-[17px] text-[var(--hq-ash)]'>
-            Each level is 10 to 60 minutes of real VisionOOH work, not homework. Do the missions, pass the quick check, earn XP. Progress saves on this device.
+            Each level is 10 to 90 minutes of real VisionOOH work, not homework. Do the missions, pass the quick check, earn XP. Progress saves on this device.
           </p>
         </div>
         <div className='text-right'>
