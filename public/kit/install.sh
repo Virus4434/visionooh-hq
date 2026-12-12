@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Deep's Playbook - skills installer for Claude Code (macOS / Linux / WSL).
-#   curl -fsSL https://raw.githubusercontent.com/OWNER/visionooh-hq/main/public/kit/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Virus4434/visionooh-hq/main/public/kit/install.sh | bash
 # Existing skills with the same name are never overwritten.
 set -euo pipefail
-REPO="https://github.com/OWNER/visionooh-hq/archive/refs/heads/main.tar.gz"
+REPO="https://github.com/Virus4434/visionooh-hq/archive/refs/heads/main.tar.gz"
 DEST="$HOME/.claude/skills"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$DEST"

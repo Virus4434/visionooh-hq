@@ -1,8 +1,8 @@
 # Deep's Playbook - skills installer for Claude Code (Windows PowerShell).
-#   irm https://raw.githubusercontent.com/OWNER/visionooh-hq/main/public/kit/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/Virus4434/visionooh-hq/main/public/kit/install.ps1 | iex
 # Existing skills with the same name are never overwritten.
 $ErrorActionPreference = "Stop"
-$zipUrl = "https://github.com/OWNER/visionooh-hq/archive/refs/heads/main.zip"
+$zipUrl = "https://github.com/Virus4434/visionooh-hq/archive/refs/heads/main.zip"
 $dest = Join-Path $HOME ".claude\skills"
 $tmp = Join-Path $env:TEMP ("deep-playbook-" + [guid]::NewGuid())
 New-Item -ItemType Directory -Force -Path $dest, $tmp | Out-Null

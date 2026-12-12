@@ -1,5 +1,5 @@
 // End-to-end test of the lead vault login and the main page layout.
-// Usage (from web/): CODE=<access code> node scripts/e2e-leads.cjs https://OWNER.github.io/visionooh-hq /tmp/shots
+// Usage (from web/): CODE=<access code> node scripts/e2e-leads.cjs https://Virus4434.github.io/visionooh-hq /tmp/shots
 // The access code is never stored here; pass it in the CODE environment variable.
 const { chromium } = require('playwright')
 const fs = require('fs')

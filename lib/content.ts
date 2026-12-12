@@ -3,17 +3,17 @@
 export const BASE = process.env.NEXT_PUBLIC_BASE ?? ''
 export const KIT = `${BASE}/kit`
 // GitHub repo that holds this site and the kit (used by the one-line skill installers).
-export const REPO = process.env.NEXT_PUBLIC_REPO ?? 'OWNER/visionooh-hq'
+export const REPO = process.env.NEXT_PUBLIC_REPO ?? 'Virus4434/visionooh-hq'
 
 export const PERSON = {
   name: 'Deep',
   fullName: 'Deep',
-  role: 'part of the team',
+  role: 'business development',
   company: 'VisionOOH',
   site: 'https://visionooh.in/',
 }
 
-export const PROFILE = `VisionOOH (https://visionooh.in/) is a Bharat marketing and execution agency founded by Akshay Jhinga. I work here as ${PERSON.role}.
+export const PROFILE = `VisionOOH (https://visionooh.in/) is a Bharat marketing and execution agency founded by Akshay Jhinga. I work here in ${PERSON.role}.
 - Sells: ATL and OOH (hoardings, unipoles, gantries, transit), BTL, trade and rural activation, events, retail branding, signage, large-format printing, wall paintings, retail interiors, marketing collaterals. Own manufacturing facility, pan India.
 - Network: 100+ Tier 1, 2 and 3 cities across Jharkhand, Bihar, Maharashtra, Uttar Pradesh, Rajasthan, Karnataka, Andhra Pradesh, Tamil Nadu, Odisha, Delhi NCR, J&K and Himachal. Key towns: Ranchi, Bokaro, Dhanbad, Jamshedpur, Patna, Gaya, Nashik, Dhule, Jalgaon, Kolhapur, Akola, Jaipur, Barmer, Jaisalmer, Puri, Rourkela.
 - Clients: OOH campaigns for Amul, DS Group, Mother Dairy and Vadilal.
@@ -493,63 +493,56 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
     id: 'station',
     n: 9,
     code: 'STATION',
-    title: 'Your own AI, always on',
-    tagline: 'An assistant on a server that pings you on Telegram.',
-    result: 'a morning brief landing on your Telegram every weekday at 8.',
-    minutes: 60,
+    title: 'Your AI, on autopilot',
+    tagline: 'Jobs that run on a schedule. No server, no code.',
+    result: 'a morning brief waiting for you in Claude every weekday at 8.',
+    minutes: 30,
     learn: [
-      'A VPS is a small computer you rent online. It stays on 24/7, even when your laptop is shut.',
-      'Hermes is a free AI agent you install on it. You chat with it on Telegram and it runs jobs on a schedule.',
-      'Block an hour for this level. Ask Claude to walk you through each step as you go.',
+      'A scheduled task is a prompt Claude runs by itself: hourly, daily, on weekdays or weekly.',
+      'It runs in the cloud, so it still happens when your laptop is shut. It comes with the paid Claude plan, nothing extra to buy.',
+      'Start with jobs that only read and summarise. Claude drafts, you decide and send.',
     ],
     tasks: [
       {
         id: 's1',
-        title: 'Rent a small VPS',
-        body: 'Something like OVHcloud VPS-1 with Ubuntu 24.04, about S$7 a month. Check with Akshay before paying for it.',
-        xp: 30,
-        link: { label: 'OVHcloud VPS', href: 'https://www.ovhcloud.com/en/vps/' },
+        title: 'Find scheduled tasks',
+        body: 'Open the Claude desktop app. In Cowork, click Scheduled in the sidebar, then New task. Or just describe a job and when to run it in any chat, then hit Schedule.',
+        xp: 20,
+        link: { label: 'How scheduled tasks work', href: 'https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork' },
       },
       {
         id: 's2',
-        title: 'Install Hermes',
-        body: 'On the server, run these one by one. Setup asks which AI model to use and for its key.',
+        title: 'Set up your morning brief',
+        body: 'Weekdays at 8 am. Paste this as the task.',
         xp: 40,
-        prompt: 'curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\nhermes setup',
+        prompt: 'Give me a short morning brief for my business development work at VisionOOH: the top 3 things to do today, any big FMCG, dairy or auto marketing news in India from the last day (with sources), and one lead or client I should follow up with. Keep it under 150 words.',
       },
       {
         id: 's3',
-        title: 'Connect a Telegram bot',
-        body: 'In Telegram, message @BotFather, send /newbot and copy the token. Then run this and paste it in.',
-        xp: 30,
-        prompt: 'hermes gateway setup\nhermes gateway install',
+        title: 'Add a Monday pipeline check',
+        body: 'Mondays at 9 am. If Gmail or Calendar is connected, Claude can read them for this.',
+        xp: 40,
+        prompt: 'Weekly pipeline check. Look at my emails and calendar from last week. List every brand I pitched or met, the last thing that happened, and the next step. Flag anything that needs Akshay’s sign-off (rates, discounts, contracts). End with this week’s top 5.',
       },
       {
         id: 's4',
-        title: 'Set up your morning brief',
-        body: 'One command, and it messages you every weekday at 8 am.',
-        xp: 40,
-        prompt: 'hermes cron create "0 8 * * 1-5" "Give me a short morning brief: top 3 things to do today for VisionOOH, any big FMCG or dairy marketing news in India, and one lead to follow up." --name morning-brief --deliver telegram',
-      },
-      {
-        id: 's5',
         title: 'Learn the safety rules',
-        body: 'Never share the bot token. Only let your own Telegram account talk to the bot. No bank or password access, ever. Start with read-only jobs, and check what it sends before you act on it.',
+        body: 'Scheduled tasks draft, they never send. Don’t give them bank or password access. Rates and approvals still go to Akshay. Read each result before you act on it, and pause any task you stop using.',
         xp: 20,
       },
     ],
     quiz: [
       {
-        q: 'Why use a VPS and not your laptop?',
-        options: ['It’s faster at typing', 'It stays on 24/7, so scheduled jobs always run', 'It’s free'],
+        q: 'Does a scheduled task need your laptop on?',
+        options: ['Yes, always', 'No, it runs in the cloud', 'Only on weekends'],
         answer: 1,
-        why: 'Your laptop sleeps. The server doesn’t, so the 8 am brief always lands.',
+        why: 'It runs on Claude’s side, so the 8 am brief lands even if your laptop is asleep. Only tasks tied to a folder on your computer need it awake.',
       },
       {
-        q: 'Someone asks for your bot token. You…',
-        options: ['Send it, it’s just a code', 'Never share it', 'Post it in the group'],
+        q: 'Your Monday check finds a client asking for 15% off. You…',
+        options: ['Let the task reply with a yes', 'Take it to Akshay with a drafted answer', 'Ignore it'],
         answer: 1,
-        why: 'Anyone with the token can control your bot. Keep it private like a password.',
+        why: 'Rates and discounts are Akshay’s call. Claude can draft the reply; Akshay approves it.',
       },
     ],
   },
@@ -621,6 +614,6 @@ export const GLOSSARY = [
   { term: 'Hallucination', def: 'When AI states something confidently that is wrong. Check numbers and names.' },
   { term: 'Research mode', def: 'Claude searches many web pages and returns a report with sources.' },
   { term: 'GitHub', def: 'A free site where people share code and AI skills. One project there is called a repo.' },
-  { term: 'VPS', def: 'A small computer you rent online that stays on all the time. Your own AI can live there.' },
+  { term: 'Scheduled task', def: 'A prompt Claude runs by itself on a timetable, like every weekday at 8 am.' },
   { term: 'Claude Code', def: 'Claude running on your computer, inside a folder, able to read and write files.' },
 ]

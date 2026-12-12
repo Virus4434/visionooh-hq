@@ -3,7 +3,7 @@
 Deep's mission control for learning Claude at VisionOOH: a 9-level course with XP and ranks,
 eleven ready-made skills, an Obsidian "second brain", and a private lead vault.
 
-Live site: `https://OWNER.github.io/visionooh-hq/` · Playbook: `https://OWNER.github.io/visionooh-hq/kit/`
+Live site: `https://Virus4434.github.io/visionooh-hq/` · Playbook: `https://Virus4434.github.io/visionooh-hq/kit/`
 
 It is a static Next.js site. Every push to `main` rebuilds it and publishes it to GitHub Pages
 (see `.github/workflows/pages.yml`). Progress is saved in each browser, nothing is sent anywhere.
@@ -43,5 +43,5 @@ npm run dev        # http://localhost:3000
 ## Install the skills in Claude Code
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/visionooh-hq/main/public/kit/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Virus4434/visionooh-hq/main/public/kit/install.sh | bash
 ```

@@ -16,11 +16,11 @@ description: Draft replies to client emails or WhatsApp messages, including tric
    Hinglish).
 4. For hard cases use these moves:
    - Discount ask: hold the rate, offer value instead (extra week, better site, free
-     printing change) only if Deep approves it.
+     printing change) only if Akshay approves it.
    - Delay or problem: own it, give the fix and a time, no excuses.
    - Payment chase: polite, specific (invoice number, amount, due date), one clear ask.
 
 ## Rules
 
-- Never promise a rate, date or free extra Deep has not approved.
+- Never promise a rate, date or free extra Akshay has not approved.
 - Deep sends. Claude never sends.

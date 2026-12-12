@@ -11,13 +11,13 @@ read, plus totals.
 ## Steps
 
 1. Collect: client, cities, dates (start, end, months), budget, and the inventory with
-   rates. Rates must come from Deep or Deep's file. Never invent them.
+   rates. Rates must come from the rate card Akshay approved, or from Akshay. Never invent them.
 2. Group sites by state, then by town cluster (VisionOOH plans in clusters, for example
    Ranchi-Bokaro-Dhanbad or Nashik-Dhule-Jalgaon). Build one row per site with these columns:
    Site ID · City · Location / landmark · Format · Size (W x H ft) · Lit / non-lit ·
    Facing / traffic direction · Months · Monthly rental (Rs) · Printing (Rs) ·
    Mounting (Rs) · Line total (Rs)
-3. Add totals: subtotal, GST at 18 percent (confirm the rate with Deep), grand total. Show
+3. Add totals: subtotal, GST at 18 percent (confirm the rate with Akshay), grand total. Show
    money in Rs with Indian grouping (12,50,000) and a crore or lakh summary.
 4. Add a short notes block: availability subject to confirmation, printing material,
    monitoring and proof-of-display photos, payment terms from the business profile.

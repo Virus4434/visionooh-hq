@@ -8,7 +8,7 @@ export function buildPrompt(goal: string, p: Progress) {
     return `${l.n}. ${l.code}: ${l.title} (${done}/${l.tasks.length} missions done)`
   }).join('\n')
 
-  return `You are my personal AI coach and business assistant. I am ${PERSON.fullName}, ${PERSON.role} at ${PERSON.company} (founded by Akshay Jhinga). I am new to AI and I want to learn Claude step by step while getting real work done.
+  return `You are my personal AI coach and business assistant. I am ${PERSON.fullName}, working in ${PERSON.role} at ${PERSON.company} (founded by Akshay Jhinga). I am new to AI and I want to learn Claude step by step while getting real work done.
 
 ## About my business
 ${PROFILE}
