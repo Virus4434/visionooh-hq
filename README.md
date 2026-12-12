@@ -22,7 +22,7 @@ It is a static Next.js site. Every push to `main` rebuilds it and publishes it t
 
 ## Add your lead list
 
-The vault ships empty. To add your own list (CSV or JSON with columns like
+The vault holds the 7,522-lead list from Nov 2026 (encrypted; unlock it with your access code). To replace it with a new list (CSV or JSON with columns like
 `Tier, Sector, Company, Name, Title, Email, LinkedIn, City, State, Domain`):
 
 ```bash

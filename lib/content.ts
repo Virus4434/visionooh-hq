@@ -332,12 +332,12 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
     n: 6,
     code: 'ORBIT',
     title: 'Turn leads into meetings',
-    tagline: 'A big list of marketing people. Start with ten.',
+    tagline: '7,522 marketing people. Start with ten.',
     result: 'ten personal first messages, ready for you to send.',
     minutes: 30,
     learn: [
-      'Your lead vault holds your own list of marketing people, locked with your access code.',
-      'Start with the Senior ones: the people who actually sign off on outdoor spend.',
+      'Your lead vault holds 7,522 marketing people at 440+ Indian companies, locked with your access code.',
+      'Start with the Senior ones: 886 people who actually sign off on outdoor spend.',
       'Short and specific wins. Something true about them, one line of proof, one easy ask.',
     ],
     tasks: [
@@ -592,7 +592,7 @@ export const VAULT = [
 ]
 
 // Your own lead list. Fill these in after you add it with scripts/encrypt-leads.mjs (0 = no list yet).
-export const LEADS = { people: 0, companies: 0, senior: 0 }
+export const LEADS = { people: 7522, companies: 440, senior: 886 }
 
 export const STATS = [
   LEADS.people

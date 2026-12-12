@@ -86,7 +86,7 @@ function Gate({ stage, onOpen, onStage }: { stage: Stage; onOpen: (raw: Uint8Arr
   const head = {
     checking: ['One sec', 'Checking this device…', ''],
     empty: ['Not set up yet', 'Your vault is empty', 'Add your own lead list and pick an access code. Only the locked file goes online; the list itself never leaves your computer unencrypted. Steps are in the repo README under “Add your lead list”.'],
-    code: ['Step 1 of 2', 'Enter your access code', 'The code you picked when you added your list. You only need it once on this device.'],
+    code: ['Step 1 of 2', 'Enter your access code', 'Enter your access code. You only need it once on this device.'],
     setpw: ['Step 2 of 2', 'Now set your own password', 'Pick something you’ll remember. It stays on this device, nobody else can see it.'],
     password: ['Welcome back', 'Enter your password', 'The one you set the first time on this device.'],
     open: ['', '', ''],
@@ -485,7 +485,7 @@ No fake familiarity. Do not invent facts; say "not found" when you can't verify.
       </div>
 
       <p className='mt-8 text-[13px] leading-relaxed text-[var(--hq-dim)]'>
-        Your own list. Titles change, so check LinkedIn before you write. Claude only gets names, titles and companies, never emails. Need a refresh? Re-run the encrypt script with a new list. ·{' '}
+        Pulled on 23 Nov 2026. Titles change, so check LinkedIn before you write. Claude only gets names, titles and companies, never emails. Need a refresh? Re-run the encrypt script with a new list. ·{' '}
         <a href={`${BASE}/#levels`} className='underline-offset-4 hover:underline'>Back to Level 6</a>
       </p>
     </section>
