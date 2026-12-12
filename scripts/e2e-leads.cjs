@@ -125,7 +125,7 @@ fs.mkdirSync(shots, { recursive: true })
     return { track: t, node: node.getBoundingClientRect().top, badge: badge ? badge.getBoundingClientRect().top : null, codes: [...track.querySelectorAll('button')].map(b => b.textContent).join('|') }
   })
   check(clip.node > clip.track && (clip.badge === null || clip.badge >= clip.track), 'mission map nodes and badge sit inside the track')
-  check(clip.codes.includes('RADAR') && clip.codes.includes('STATION'), 'RADAR and STATION on the map')
+  check(clip.codes.includes('RADAR') && clip.codes.includes('STATION') && clip.codes.includes('BEACON'), 'RADAR, STATION and BEACON on the map')
   await page.screenshot({ path: `${shots}/06-map.png` })
 
   const real = errors.filter(e => !/favicon|WebGL|GPU|swiftshader|GL Driver|Automatic fallback/i.test(e))

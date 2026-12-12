@@ -571,6 +571,99 @@ Rules: keep answers short and practical. Never invent rates, sites, dates, reach
       },
     ],
   },
+  {
+    id: 'beacon',
+    n: 10,
+    code: 'BEACON',
+    title: 'Your own AI, always on',
+    tagline: 'Hermes on a free server, talking to you on Telegram in your own tone.',
+    result: 'an assistant you can text any time, with a morning brief on Telegram every weekday at 8.',
+    minutes: 90,
+    learn: [
+      'Hermes is a free, open-source AI agent from Nous Research. It lives on a computer that never sleeps and you chat with it on Telegram, like a colleague.',
+      'Why bother after Level 9? It’s two-way: text it a job from your phone (“research Britannia, draft a WhatsApp to Rahul”) and it answers right there. Alerts land as phone notifications.',
+      'It can run free: an Oracle Cloud “Always Free” server (or a spare PC that stays on) plus a free AI model from Google Gemini or OpenRouter.',
+      'A SOUL.md file tells it how you write, so its drafts sound like you, not like a robot.',
+      'This is for your own assistant and for people who already message you. It is not for cold outreach; that stays on email (Level 9).',
+    ],
+    tasks: [
+      {
+        id: 'b1',
+        title: 'Get an always-on computer',
+        body: 'Free: make an Oracle Cloud account (they ask for a card to verify, the Always Free tier isn’t charged) and create an Always Free Ubuntu VM. Or use a spare PC at home that stays on. Paid and simpler: a small VPS like OVHcloud VPS-1, about ₹600 a month; ask Akshay first if the company pays.',
+        xp: 30,
+        link: { label: 'Oracle Cloud Free Tier', href: 'https://www.oracle.com/cloud/free/' },
+      },
+      {
+        id: 'b2',
+        title: 'Get a free AI key',
+        body: 'Make a free API key in Google AI Studio (Gemini) or OpenRouter (pick a model marked free). Free tiers have daily limits, which is plenty for one person. Keep the key private like a password.',
+        xp: 20,
+        link: { label: 'Google AI Studio', href: 'https://aistudio.google.com/apikey' },
+      },
+      {
+        id: 'b3',
+        title: 'Install Hermes',
+        body: 'Connect to your server (Oracle shows you how), then run these one by one. Setup asks which model to use: choose Gemini or OpenRouter and paste your key.',
+        xp: 40,
+        prompt: 'curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\nhermes setup',
+        link: { label: 'Hermes docs', href: 'https://hermes-agent.nousresearch.com/docs' },
+      },
+      {
+        id: 'b4',
+        title: 'Connect your Telegram bot',
+        body: 'In Telegram, message @BotFather, send /newbot and copy the token. Run this, pick Telegram, paste the token, and allow only your own Telegram account.',
+        xp: 30,
+        prompt: 'hermes gateway setup\nhermes gateway install',
+      },
+      {
+        id: 'b5',
+        title: 'Teach it your tone (SOUL.md)',
+        body: 'Copy 30 to 50 real messages you sent (WhatsApp, email, LinkedIn) into Claude with this prompt. Save what it gives you as Hermes’ SOUL.md (ask Hermes on Telegram “where is my SOUL.md?”).',
+        xp: 40,
+        prompt: 'Here are 40 messages I wrote (pasted below). Write a SOUL.md for my AI assistant that captures how I write: greeting style (bhaiya, sir, ji…), English/Hindi/Hinglish mix, message length, emojis or not, how I say no, how I follow up. Add these rules: I work in business development at VisionOOH; never commit to rates, discounts, dates or contracts, say I will confirm with Akshay; never send anything to a new contact; keep replies short. Give examples of 5 typical replies in my voice.\n\n[paste your messages here]',
+      },
+      {
+        id: 'b6',
+        title: 'Set up your morning brief',
+        body: 'One command, and it messages you on Telegram every weekday at 8 am.',
+        xp: 30,
+        prompt: 'hermes cron create "0 8 * * 1-5" "Give me a short morning brief for my business development work at VisionOOH: top 3 things to do today, any big FMCG, dairy or auto marketing news in India with sources, and one lead or client to follow up. Under 150 words, in my tone." --name morning-brief --deliver telegram',
+      },
+      {
+        id: 'b7',
+        title: 'Optional: WhatsApp auto-replies',
+        body: 'Hermes can link to WhatsApp (run hermes gateway setup again and pick WhatsApp) and answer people who already message you, like “Yes bhaiya, in a meeting, will call you once free.” Read the warning below first. Safer: use a spare number, or the official WhatsApp Business API, and let it only send holding replies, never prices or promises.',
+        xp: 20,
+      },
+      {
+        id: 'b8',
+        title: 'Learn the safety rules',
+        body: 'The quick WhatsApp link is unofficial: it breaks WhatsApp’s rules and the number can be banned, fastest if it messages strangers or many people. Never use it for cold or bulk messages. Never share the bot token or AI key. Only your own Telegram account may talk to the bot. No bank or password access. Rates, discounts and approvals always go to Akshay.',
+        xp: 20,
+      },
+    ],
+    quiz: [
+      {
+        q: 'What does Hermes give you that a Claude scheduled task doesn’t?',
+        options: ['Free cold emails', 'A two-way chat on your phone that can also run jobs on a timer', 'Nothing'],
+        answer: 1,
+        why: 'You text it jobs from Telegram and it answers there; it can also run scheduled jobs and reach other channels.',
+      },
+      {
+        q: 'Can the WhatsApp link send cold messages to your lead list?',
+        options: ['Yes, it’s faster than email', 'No, that gets the number banned', 'Only on weekends'],
+        answer: 1,
+        why: 'Bulk or cold messages through an unofficial link break WhatsApp’s rules. Keep it to people who already talk to you, and keep cold outreach on email.',
+      },
+      {
+        q: 'A client on WhatsApp asks for a better rate. Your bot…',
+        options: ['Offers 10% off', 'Says you’ll confirm with Akshay and flags it to you', 'Ignores it'],
+        answer: 1,
+        why: 'Rates and discounts are Akshay’s call. The bot only sends holding replies.',
+      },
+    ],
+  },
 ]
 
 export const RANKS = [
@@ -640,6 +733,8 @@ export const GLOSSARY = [
   { term: 'Research mode', def: 'Claude searches many web pages and returns a report with sources.' },
   { term: 'GitHub', def: 'A free site where people share code and AI skills. One project there is called a repo.' },
   { term: 'Scheduled task', def: 'A prompt Claude runs by itself on a timetable, like every weekday at 8 am.' },
+  { term: 'VPS', def: 'A small computer you rent online that stays on all the time. Your own AI can live there.' },
+  { term: 'SOUL.md', def: 'A text file that tells your Hermes assistant who you are and how you write.' },
   { term: 'Warm-up', def: 'A new inbox sends and gets a few emails a day for two weeks, so email providers trust it before you send cold emails.' },
   { term: 'Claude Code', def: 'Claude running on your computer, inside a folder, able to read and write files.' },
 ]
